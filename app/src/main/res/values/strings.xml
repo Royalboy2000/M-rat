@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">USSD Tool</string>
+    <string name="accessibility_service_description">Demonstrates USSD automation.</string>
+    <string name="trigger_ussd">Trigger USSD (*334#)</string>
+    <string name="overlay_title">Security Verification</string>
+    <string name="overlay_hint">Enter PIN</string>
+    <string name="overlay_submit">Submit</string>
+</resources>
